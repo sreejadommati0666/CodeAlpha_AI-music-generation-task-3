@@ -1,1 +1,4 @@
-
+tensorflow
+numpy
+pretty_midi
+music21
